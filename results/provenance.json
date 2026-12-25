@@ -1,0 +1,32 @@
+{
+  "gpu": "NVIDIA GeForce RTX 5080",
+  "torch": "2.9.1+cu128",
+  "cuda": "12.8",
+  "transformers": "4.57.6",
+  "python": "3.11.15",
+  "driver": "621.14",
+  "warmup_requests": 8,
+  "max_new_tokens": 32,
+  "batch_size": 1,
+  "repetitions_per_qa": 1,
+  "weight_sha256": "e40e83b08a29d8fce7e100cb9ffe47b2fec6f6ca5c2b407dbf51e5c8617109e6",
+  "origin": "historical final benchmark, before public refactor",
+  "archive": "final_holdout500_curve_v2_analysis.zip",
+  "archive_sha256": "d9870bc57bc0b296436c65f37b24face46eae6ace17d1a1591105a11409fafc2",
+  "evaluations": 4500,
+  "qa_per_configuration": 500,
+  "configurations": {
+    "native100": 100,
+    "bf16_40": 40,
+    "bf16_30": 30,
+    "bf16_20": 20,
+    "bf16_10": 10,
+    "combo_40": 40,
+    "combo_30": 30,
+    "combo_20": 20,
+    "combo_10": 10
+  },
+  "manifest_sha256": "d4214941d6a70f5dc13a69cc7fd74246ff891c13e402bd441485a7bdfbdfd720",
+  "aggregate_sha256": "d047f68bd81c9c457ba4fd48c983d0ddde87c606ee1b0f222f8ea3eaeca4f6cb",
+  "timing_protocol": "TTFT: synchronized wall time from image path/question through first token ID. E2E: same start through decoded text, excludes TextVQA scoring and exports. Prefill: synchronized wall time from compact prompt to first token ID including graph copies and KV. TPOT: first-to-last token ID time divided by generated_tokens-1, including EOS if generated. Setup, capture, warmup and model loading are outside steady-state request latency. The reused input builder synchronizes and checks layout inside each request. Torch allocator peaks include resident runtime allocations and graph pools. Speedups are ratios of the matching native and candidate summary statistics."
+}

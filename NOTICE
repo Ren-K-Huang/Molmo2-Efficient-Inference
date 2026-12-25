@@ -1,0 +1,14 @@
+Molmo2 Efficient Inference
+
+The project integrates with Allen Institute for AI's Molmo2-4B, distributed
+separately under the Apache License, Version 2.0. See the upstream project
+and model card for their notices and terms.
+https://github.com/allenai/molmo2
+https://huggingface.co/allenai/Molmo2-4B
+
+The TextVQA answer normalizer in src/molmo2_efficiency/textvqa.py is adapted
+from the MMF/Pythia EvalAIAnswerProcessor lineage. Copyright (c) Facebook, Inc.
+and its affiliates. All rights reserved. See licenses/MMF-BSD-3-Clause.txt.
+https://github.com/facebookresearch/mmf/blob/main/LICENSE
+
+Research and dataset citations are listed in docs/references.md.
